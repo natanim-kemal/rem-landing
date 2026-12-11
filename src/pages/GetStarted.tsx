@@ -159,7 +159,7 @@ const GetStarted = () => {
 
       <footer className="get-foot">
         <div className="wrap">
-          <p>© {new Date().getFullYear()} rem · natanim.dev</p>
+          <p>© {new Date().getFullYear()} rem · natanim.com</p>
           <Link to="/">Back to rem</Link>
         </div>
       </footer>
